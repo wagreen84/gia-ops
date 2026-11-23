@@ -1,7 +1,7 @@
 {
   "title": "Agency operations",
   "summary": "Top: up to 5 decisions that need you (spend, sending as you, legal/compliance, hiring/firing, or irreversible). Everything else is folded away for the bots. Reply / Remind / Completed open Grok Bot chats (no prefilled text — use the on-page hints).",
-  "updated_et": "2026-11-10 9:44 PM ET",
+  "updated_et": "2026-11-23 8:54 AM ET",
   "deep_link_note": "Only grokbot://app/v1/agent?id=<id> is documented. No message prefill param.",
   "needs_you_count": 11,
   "needs_you_cap": 5,
@@ -10,7 +10,7 @@
     "waiting": 14,
     "inflight": 13,
     "completed": 4,
-    "later": 3
+    "later": 4
   },
   "items": [
     {
@@ -831,6 +831,25 @@
       "completed_hint": "say: done — Oshane dials page — label corrections"
     },
     {
+      "id": "not-doing-list",
+      "title": "Not-doing list (books and ideas we passed on)",
+      "status": "Reference",
+      "tone": null,
+      "owner": "CEO",
+      "owner_id": "199b0623-abec-49d8-92fe-0c9369b3efd2",
+      "note": "Ideas we passed on, so they don't come back. 1) EOS/Traction as the operating system: Scalable (Deiss) is the base, per Bill 11/17. 2) CFO $10k/mo reserve set-aside + draw cap: Bill said not now 11/17; revisit only if cash drops.",
+      "bucket": "later",
+      "needs_you": false,
+      "decision_kind": null,
+      "urgency": null,
+      "reply_href": "grokbot://app/v1/agent?id=199b0623-abec-49d8-92fe-0c9369b3efd2",
+      "remind_href": "grokbot://app/v1/agent?id=199b0623-abec-49d8-92fe-0c9369b3efd2",
+      "completed_href": "grokbot://app/v1/agent?id=199b0623-abec-49d8-92fe-0c9369b3efd2",
+      "reply_hint": null,
+      "remind_hint": "say: remind me about \"Not-doing list (books and ideas we passed on)\"",
+      "completed_hint": "say: done — Not-doing list (books and ideas we passed on)"
+    },
+    {
       "id": "profit-first-accounts",
       "title": "Profit First accounts + payroll / lead-spend caps",
       "status": "Needs chat yes",
@@ -852,11 +871,11 @@
     {
       "id": "scaling-people-rules",
       "title": "Scaling People rules → founding doc / charters / quarterly goals",
-      "status": "On paper only",
+      "status": "Applying",
       "tone": null,
       "owner": "CEO",
       "owner_id": "199b0623-abec-49d8-92fe-0c9369b3efd2",
-      "note": "Not live yet.",
+      "note": "All 6 charters on file; founding doc drafted 11/23 (heads mark up, then one yes/no for you). Still open: quarterly goals for 3 heads, Thursday updates from every head.",
       "bucket": "later",
       "needs_you": false,
       "decision_kind": null,
