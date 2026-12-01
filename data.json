@@ -1,13 +1,13 @@
 {
   "title": "Agency operations",
   "summary": "Top: up to 5 decisions that need you (spend, sending as you, legal/compliance, hiring/firing, or irreversible). Everything else is folded away for the bots. Reply / Remind / Completed open Grok Bot chats (no prefilled text — use the on-page hints).",
-  "updated_et": "2026-11-30 7:33 AM ET",
+  "updated_et": "2026-12-01 7:41 AM ET",
   "deep_link_note": "Only grokbot://app/v1/agent?id=<id> is documented. No message prefill param.",
   "needs_you_count": 11,
   "needs_you_cap": 5,
   "counts": {
     "due": 12,
-    "waiting": 32,
+    "waiting": 36,
     "inflight": 13,
     "completed": 4,
     "later": 4
@@ -261,6 +261,25 @@
       "completed_hint": "say: done — ACA US-only auto-assign"
     },
     {
+      "id": "park-1201-aca-winback",
+      "title": "ACA win-back text to the 9 opted-in clients only",
+      "status": "Skipped twice - parked",
+      "tone": "warning",
+      "owner": "ACA Sherpa",
+      "owner_id": "262e76fc-95e1-419a-bae1-4a4d26ee58ad",
+      "note": "Window ends 12/8. Asked in two briefs.",
+      "bucket": "waiting",
+      "needs_you": false,
+      "decision_kind": null,
+      "urgency": null,
+      "reply_href": "grokbot://app/v1/agent?id=262e76fc-95e1-419a-bae1-4a4d26ee58ad",
+      "remind_href": "grokbot://app/v1/agent?id=262e76fc-95e1-419a-bae1-4a4d26ee58ad",
+      "completed_href": "grokbot://app/v1/agent?id=199b0623-abec-49d8-92fe-0c9369b3efd2",
+      "reply_hint": null,
+      "remind_hint": "say: remind me about \"ACA win-back text to the 9 opted-in clients only\"",
+      "completed_hint": "say: done — ACA win-back text to the 9 opted-in clients only"
+    },
+    {
       "id": "park-1130-brock-complaint",
       "title": "Brock complaint letter - send or drop?",
       "status": "Skipped twice - parked",
@@ -354,6 +373,25 @@
       "reply_hint": null,
       "remind_hint": "say: remind me about \"Daily callbacks-owed list in December (default callback owner)\"",
       "completed_hint": "say: done — Daily callbacks-owed list in December (default callback owner)"
+    },
+    {
+      "id": "park-1201-transcript-copies",
+      "title": "Delete bot copies of one client's call transcripts that hold SSN/bank info",
+      "status": "Skipped twice - parked",
+      "tone": "warning",
+      "owner": "Bill",
+      "owner_id": "199b0623-abec-49d8-92fe-0c9369b3efd2",
+      "note": "Irreversible, so it needs your yes. Asked in two briefs.",
+      "bucket": "waiting",
+      "needs_you": false,
+      "decision_kind": null,
+      "urgency": null,
+      "reply_href": "grokbot://app/v1/agent?id=199b0623-abec-49d8-92fe-0c9369b3efd2",
+      "remind_href": "grokbot://app/v1/agent?id=199b0623-abec-49d8-92fe-0c9369b3efd2",
+      "completed_href": "grokbot://app/v1/agent?id=199b0623-abec-49d8-92fe-0c9369b3efd2",
+      "reply_hint": null,
+      "remind_hint": "say: remind me about \"Delete bot copies of one client's call transcripts that hold SSN/bank info\"",
+      "completed_hint": "say: done — Delete bot copies of one client's call transcripts that hold SSN/bank info"
     },
     {
       "id": "fanatical-prospecting-cascade",
@@ -451,6 +489,25 @@
       "completed_hint": "say: done — Let Ashley decide the Banner Life offer (closes 12/19)"
     },
     {
+      "id": "park-1201-callrec-pr10",
+      "title": "Merge Call Recordings PR #10",
+      "status": "Skipped twice - parked",
+      "tone": "warning",
+      "owner": "Bill",
+      "owner_id": "199b0623-abec-49d8-92fe-0c9369b3efd2",
+      "note": "Bots never merge PRs. Asked in two briefs.",
+      "bucket": "waiting",
+      "needs_you": false,
+      "decision_kind": null,
+      "urgency": null,
+      "reply_href": "grokbot://app/v1/agent?id=199b0623-abec-49d8-92fe-0c9369b3efd2",
+      "remind_href": "grokbot://app/v1/agent?id=199b0623-abec-49d8-92fe-0c9369b3efd2",
+      "completed_href": "grokbot://app/v1/agent?id=199b0623-abec-49d8-92fe-0c9369b3efd2",
+      "reply_hint": null,
+      "remind_hint": "say: remind me about \"Merge Call Recordings PR #10\"",
+      "completed_hint": "say: done — Merge Call Recordings PR #10"
+    },
+    {
       "id": "park-1127-vanlal-merge",
       "title": "Merge Vanlal H. into Melanie's old record (Jen owner)",
       "status": "Skipped twice - parked",
@@ -525,6 +582,25 @@
       "reply_hint": null,
       "remind_hint": "say: remind me about \"Nov 5 Sherpa Part D training — count as weekly?\"",
       "completed_hint": "say: done — Nov 5 Sherpa Part D training — count as weekly?"
+    },
+    {
+      "id": "park-1201-jar-openers",
+      "title": "Order the QualityImprint jar openers (spend)",
+      "status": "Skipped twice - parked",
+      "tone": "warning",
+      "owner": "Bill",
+      "owner_id": "199b0623-abec-49d8-92fe-0c9369b3efd2",
+      "note": "Asked 11/27 and 11/30 briefs. Say yes/no to CEO in chat any time.",
+      "bucket": "waiting",
+      "needs_you": false,
+      "decision_kind": null,
+      "urgency": null,
+      "reply_href": "grokbot://app/v1/agent?id=199b0623-abec-49d8-92fe-0c9369b3efd2",
+      "remind_href": "grokbot://app/v1/agent?id=199b0623-abec-49d8-92fe-0c9369b3efd2",
+      "completed_href": "grokbot://app/v1/agent?id=199b0623-abec-49d8-92fe-0c9369b3efd2",
+      "reply_hint": null,
+      "remind_hint": "say: remind me about \"Order the QualityImprint jar openers (spend)\"",
+      "completed_hint": "say: done — Order the QualityImprint jar openers (spend)"
     },
     {
       "id": "park-1127-globe-life-ua-fee",
