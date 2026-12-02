@@ -1,13 +1,13 @@
 {
   "title": "Agency operations",
   "summary": "Top: up to 5 decisions that need you (spend, sending as you, legal/compliance, hiring/firing, or irreversible). Everything else is folded away for the bots. Reply / Remind / Completed open Grok Bot chats (no prefilled text — use the on-page hints).",
-  "updated_et": "2026-12-01 7:41 AM ET",
+  "updated_et": "2026-12-02 7:37 AM ET",
   "deep_link_note": "Only grokbot://app/v1/agent?id=<id> is documented. No message prefill param.",
   "needs_you_count": 11,
   "needs_you_cap": 5,
   "counts": {
     "due": 12,
-    "waiting": 36,
+    "waiting": 37,
     "inflight": 13,
     "completed": 4,
     "later": 4
@@ -362,7 +362,7 @@
       "tone": "warn",
       "owner": "head of sales",
       "owner_id": "2764bb6d-f08e-4aec-8a4a-6d2030c56cbd",
-      "note": "Callbacks 11/16-24: at most 2 of 27 on time; Bill owns 74% of owed. Asked 11/24 and 11/25.",
+      "note": "Callbacks 11/16-24: at most 2 of 27 on time; Bill owns 74% of owed. Asked 11/24, 11/25, and again 12/1 (admin-team callback owner). Not asked again.",
       "bucket": "waiting",
       "needs_you": false,
       "decision_kind": null,
@@ -544,6 +544,25 @@
       "reply_hint": null,
       "remind_hint": "say: remind me about \"Messenger and Pre-AEP entry-assign\"",
       "completed_hint": "say: done — Messenger and Pre-AEP entry-assign"
+    },
+    {
+      "id": "park-1202-aca-avmed-call-agent",
+      "title": "Name the US agent for one ACA client AvMed call (Alex, Ruben, or you)",
+      "status": "Skipped twice - parked",
+      "tone": "warning",
+      "owner": "head of sales",
+      "owner_id": "2764bb6d-f08e-4aec-8a4a-6d2030c56cbd",
+      "note": "Asked 11/30 and 12/1. You said a US agent, not Lacie; no name yet. Held, no outreach. Answer in CEO chat any time.",
+      "bucket": "waiting",
+      "needs_you": false,
+      "decision_kind": null,
+      "urgency": null,
+      "reply_href": "grokbot://app/v1/agent?id=2764bb6d-f08e-4aec-8a4a-6d2030c56cbd",
+      "remind_href": "grokbot://app/v1/agent?id=2764bb6d-f08e-4aec-8a4a-6d2030c56cbd",
+      "completed_href": "grokbot://app/v1/agent?id=199b0623-abec-49d8-92fe-0c9369b3efd2",
+      "reply_hint": null,
+      "remind_hint": "say: remind me about \"Name the US agent for one ACA client AvMed call (Alex, Ruben, or you)\"",
+      "completed_hint": "say: done — Name the US agent for one ACA client AvMed call (Alex, Ruben, or you)"
     },
     {
       "id": "new-era-docusign",
