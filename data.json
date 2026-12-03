@@ -1,13 +1,13 @@
 {
   "title": "Agency operations",
   "summary": "Top: up to 5 decisions that need you (spend, sending as you, legal/compliance, hiring/firing, or irreversible). Everything else is folded away for the bots. Reply / Remind / Completed open Grok Bot chats (no prefilled text — use the on-page hints).",
-  "updated_et": "2026-12-02 7:37 AM ET",
+  "updated_et": "2026-12-03 7:35 AM ET",
   "deep_link_note": "Only grokbot://app/v1/agent?id=<id> is documented. No message prefill param.",
   "needs_you_count": 11,
   "needs_you_cap": 5,
   "counts": {
     "due": 12,
-    "waiting": 37,
+    "waiting": 39,
     "inflight": 13,
     "completed": 4,
     "later": 4
@@ -299,6 +299,25 @@
       "completed_hint": "say: done — Brock complaint letter - send or drop?"
     },
     {
+      "id": "park-1203-cmo-dec-emails",
+      "title": "CMO December welcome + keep-warm emails as drafts (still off)",
+      "status": "Skipped twice - parked",
+      "tone": "warning",
+      "owner": "CMO",
+      "owner_id": "56147307-2ac6-4986-bb3a-340849ebe1d8",
+      "note": "Asked in 12/1 and 12/2 briefs. Drafts only; turning anything on is a later yes. Answer here or in CEO chat any time.",
+      "bucket": "waiting",
+      "needs_you": false,
+      "decision_kind": null,
+      "urgency": null,
+      "reply_href": "grokbot://app/v1/agent?id=56147307-2ac6-4986-bb3a-340849ebe1d8",
+      "remind_href": "grokbot://app/v1/agent?id=56147307-2ac6-4986-bb3a-340849ebe1d8",
+      "completed_href": "grokbot://app/v1/agent?id=199b0623-abec-49d8-92fe-0c9369b3efd2",
+      "reply_hint": null,
+      "remind_hint": "say: remind me about \"CMO December welcome + keep-warm emails as drafts (still off)\"",
+      "completed_hint": "say: done — CMO December welcome + keep-warm emails as drafts (still off)"
+    },
+    {
       "id": "park-1130-microsoft-pw",
       "title": "Change Microsoft account password",
       "status": "Skipped twice - parked",
@@ -487,6 +506,25 @@
       "reply_hint": null,
       "remind_hint": "say: remind me about \"Let Ashley decide the Banner Life offer (closes 12/19)\"",
       "completed_hint": "say: done — Let Ashley decide the Banner Life offer (closes 12/19)"
+    },
+    {
+      "id": "park-1203-lacie-card-autopost",
+      "title": "Let PA post the 9:30 Lacie card to #va-handoffs without your Send (30-day test)",
+      "status": "Skipped twice - parked",
+      "tone": "warning",
+      "owner": "Bill",
+      "owner_id": "199b0623-abec-49d8-92fe-0c9369b3efd2",
+      "note": "Asked in 12/1 and 12/2 briefs. Only you can grant it, in Personal Assistant's chat. No card has reached Lacie since 11/23; Khaukha save call still not made.",
+      "bucket": "waiting",
+      "needs_you": false,
+      "decision_kind": null,
+      "urgency": null,
+      "reply_href": "grokbot://app/v1/agent?id=199b0623-abec-49d8-92fe-0c9369b3efd2",
+      "remind_href": "grokbot://app/v1/agent?id=199b0623-abec-49d8-92fe-0c9369b3efd2",
+      "completed_href": "grokbot://app/v1/agent?id=199b0623-abec-49d8-92fe-0c9369b3efd2",
+      "reply_hint": null,
+      "remind_hint": "say: remind me about \"Let PA post the 9:30 Lacie card to #va-handoffs without your Send (30-day test)\"",
+      "completed_hint": "say: done — Let PA post the 9:30 Lacie card to #va-handoffs without your Send (30-day test)"
     },
     {
       "id": "park-1201-callrec-pr10",
