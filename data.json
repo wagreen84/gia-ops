@@ -1,13 +1,13 @@
 {
   "title": "Agency operations",
   "summary": "Top: up to 5 decisions that need you (spend, sending as you, legal/compliance, hiring/firing, or irreversible). Everything else is folded away for the bots. Reply / Remind / Completed open Grok Bot chats (no prefilled text — use the on-page hints).",
-  "updated_et": "2026-12-03 7:35 AM ET",
+  "updated_et": "2026-12-04 7:40 AM ET",
   "deep_link_note": "Only grokbot://app/v1/agent?id=<id> is documented. No message prefill param.",
   "needs_you_count": 11,
   "needs_you_cap": 5,
   "counts": {
     "due": 12,
-    "waiting": 39,
+    "waiting": 41,
     "inflight": 13,
     "completed": 4,
     "later": 4
@@ -278,6 +278,25 @@
       "reply_hint": null,
       "remind_hint": "say: remind me about \"ACA win-back text to the 9 opted-in clients only\"",
       "completed_hint": "say: done — ACA win-back text to the 9 opted-in clients only"
+    },
+    {
+      "id": "park-1204-dec-people-nov-drafts",
+      "title": "Add December's T65 and Med Supp people (15 T65, 40 Med Supp) to the November drafts, still off",
+      "status": "Skipped twice - parked",
+      "tone": "warning",
+      "owner": "CMO",
+      "owner_id": "56147307-2ac6-4986-bb3a-340849ebe1d8",
+      "note": "Asked in 12/2 and 12/3 briefs. Drafts only; turning anything on is a later yes. Dec 8 go target. Answer in CEO chat any time.",
+      "bucket": "waiting",
+      "needs_you": false,
+      "decision_kind": null,
+      "urgency": null,
+      "reply_href": "grokbot://app/v1/agent?id=56147307-2ac6-4986-bb3a-340849ebe1d8",
+      "remind_href": "grokbot://app/v1/agent?id=56147307-2ac6-4986-bb3a-340849ebe1d8",
+      "completed_href": "grokbot://app/v1/agent?id=199b0623-abec-49d8-92fe-0c9369b3efd2",
+      "reply_hint": null,
+      "remind_hint": "say: remind me about \"Add December's T65 and Med Supp people (15 T65, 40 Med Supp) to the November drafts, still off\"",
+      "completed_hint": "say: done — Add December's T65 and Med Supp people (15 T65, 40 Med Supp) to the November drafts, still off"
     },
     {
       "id": "park-1130-brock-complaint",
@@ -924,6 +943,25 @@
       "reply_hint": null,
       "remind_hint": "say: remind me about \"Steven Rickman never got Ultimate Health link (Sam says active)\"",
       "completed_hint": "say: done — Steven Rickman never got Ultimate Health link (Sam says active)"
+    },
+    {
+      "id": "park-1204-ext-104-109-skip",
+      "title": "Stop skipping Tim (ext 104) and Mertens (ext 109) so their recorded calls get GHL notes",
+      "status": "Skipped twice - parked",
+      "tone": "warning",
+      "owner": "Call Recordings",
+      "owner_id": "3bfeac9a-0672-4b39-90e4-f46f49e2c3a4",
+      "note": "Asked in 12/2 and 12/3 briefs. Drive filing unaffected; only GHL notes skip. Code change waits on your yes. Answer in CEO chat any time.",
+      "bucket": "waiting",
+      "needs_you": false,
+      "decision_kind": null,
+      "urgency": null,
+      "reply_href": "grokbot://app/v1/agent?id=3bfeac9a-0672-4b39-90e4-f46f49e2c3a4",
+      "remind_href": "grokbot://app/v1/agent?id=3bfeac9a-0672-4b39-90e4-f46f49e2c3a4",
+      "completed_href": "grokbot://app/v1/agent?id=199b0623-abec-49d8-92fe-0c9369b3efd2",
+      "reply_hint": null,
+      "remind_hint": "say: remind me about \"Stop skipping Tim (ext 104) and Mertens (ext 109) so their recorded calls get GHL notes\"",
+      "completed_hint": "say: done — Stop skipping Tim (ext 104) and Mertens (ext 109) so their recorded calls get GHL notes"
     },
     {
       "id": "park-1127-sunfire-unblock",
